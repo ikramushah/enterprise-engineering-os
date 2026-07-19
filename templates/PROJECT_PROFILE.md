@@ -63,6 +63,25 @@ Rationale:
 - Observability:
 - Runbooks:
 
+## Delivery platform and quality
+
+- Paved road or deployment path:
+- Build and artifact provenance:
+- Environment strategy:
+- Release and rollback strategy:
+- Quality risks and required evidence:
+- SLO and error-budget policy:
+- Incident and on-call ownership:
+
+## LLM-assisted engineering
+
+- Allowed use cases:
+- Prohibited or approval-required actions:
+- Context and data classification:
+- Required deterministic checks:
+- Evaluation suite and owner:
+- Audit and retention requirements:
+
 ## Technology choices
 
 | Concern | Choice | Reason | Exit strategy |

@@ -58,6 +58,13 @@ Use this review before first production launch and after material changes to dat
 - Feature flags have ownership, safe defaults, telemetry, and removal dates.
 - Roll-forward and rollback account for schema and event compatibility.
 
+## LLM-assisted change controls
+
+- The task contract, source revision, context boundary, permissions, and required checks are recorded.
+- Model output is treated as a proposal and accepted through independent evidence.
+- Sensitive context, prompt injection, tool permissions, and externally visible actions have explicit controls.
+- Model, prompt, tool, or policy changes are evaluated against representative regression and adversarial cases.
+
 ## Cost and sustainability
 
 - Material infrastructure and vendor costs have budgets and alerts.
@@ -74,6 +81,7 @@ Use this review before first production launch and after material changes to dat
 | Reliability/capacity |  |  |  |  |
 | Observability/operations |  |  |  |  |
 | Delivery/change safety |  |  |  |  |
+| LLM-assisted change |  |  |  |  |
 | Cost/sustainability |  |  |  |  |
 
 ## Decision rule
