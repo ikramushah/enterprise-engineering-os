@@ -17,6 +17,8 @@ This repository is not a single prompt. It is a versioned engineering operating 
 - Review and realignment workflows
 - Executable validation scripts
 - CI checks
+- SRE, DevOps/platform, and quality-engineering operating models
+- Deterministic LLM control and evaluation guidance
 
 ## Core idea
 
@@ -32,6 +34,8 @@ Model-Specific Adapter
 Implementation
             ↓
 Automated and Human Review
+            ↓
+Progressive Delivery and Runtime Evidence
 ```
 
 The Canon remains model-independent.
@@ -63,6 +67,9 @@ canon/          Permanent engineering principles
 playbooks/      Decision and implementation guidance
 patterns/       Pattern catalog with applicability and failure modes
 quality/        Testing, security, reliability, and review standards
+sre/            Reliability objectives, error budgets, incidents, and capacity
+devops/         Platform engineering, delivery, environments, and supply chain
+qe/             Quality engineering strategy, test architecture, and release evidence
 ai/             LLM execution rules and model adapters
 templates/      Project and feature artifacts
 schemas/        Machine-readable manifests
@@ -82,6 +89,7 @@ Choose the path that matches your situation:
 | Feature delivery | [`playbooks/feature-delivery.md`](playbooks/feature-delivery.md) | A verified vertical slice |
 | Production review | [`quality/production-readiness.md`](quality/production-readiness.md) | Evidence-based go/no-go decision |
 | AI-assisted work | [`ai/LLM_EXECUTION_PROTOCOL.md`](ai/LLM_EXECUTION_PROTOCOL.md) | Bounded, auditable model execution |
+| Platform readiness | [`PLATFORM_OPERATING_MODEL.md`](PLATFORM_OPERATING_MODEL.md) | A measurable SRE/DevOps/QE/LLM operating model |
 
 For a complete adoption sequence, use the [`ADOPTION_GUIDE.md`](ADOPTION_GUIDE.md).
 
@@ -146,6 +154,10 @@ World-class software is not defined by microservices, Kubernetes, event sourcing
 - Make “FAANG-level” synonymous with distributed-system complexity.
 
 Apply controls in proportion to business criticality and document exceptions with an owner and review date.
+
+## Deterministic LLM engineering
+
+LLM output is probabilistic; the engineering workflow around it does not need to be. This repository uses versioned inputs, bounded context, explicit allowed actions, schema-constrained artifacts, reproducible commands, independent verification, and traceable evidence to turn model proposals into deterministic delivery decisions. See [`ai/DETERMINISTIC_ENGINEERING.md`](ai/DETERMINISTIC_ENGINEERING.md).
 
 ## Governance and releases
 

@@ -71,6 +71,10 @@ Treat generated output as a proposal until tests and human review establish evid
 
 Review the project profile and material ADRs after major incidents, business changes, topology changes, new regulated data, or ownership changes. Retire controls that no longer manage a real risk and strengthen controls when evidence shows a gap.
 
+## 8. Assess platform readiness
+
+When multiple teams share delivery capabilities, use `PLATFORM_OPERATING_MODEL.md` and `templates/PLATFORM_READINESS.md`. Assess the supported journey across DevOps, SRE, QE, security, developer experience, cost, and controlled LLM execution. Do not claim platform readiness from tool availability alone; require an end-to-end self-service path and measured outcomes.
+
 ## Definition of successful adoption
 
 Adoption succeeds when teams can make safe changes faster because boundaries, risks, commands, and ownership are explicit. Copying every template without changing engineering behavior is not adoption.

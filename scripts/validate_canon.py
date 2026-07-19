@@ -23,6 +23,12 @@ REQUIRED = [
     "GOVERNANCE.md",
     "CONTRIBUTING.md",
     "quality/production-readiness.md",
+    "PLATFORM_OPERATING_MODEL.md",
+    "sre/SRE_OPERATING_MODEL.md",
+    "devops/DEVOPS_PLATFORM_ENGINEERING.md",
+    "qe/QUALITY_ENGINEERING_OPERATING_MODEL.md",
+    "ai/DETERMINISTIC_ENGINEERING.md",
+    "templates/PLATFORM_READINESS.md",
 ]
 
 MARKDOWN_LINK = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
