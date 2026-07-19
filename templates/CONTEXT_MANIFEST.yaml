@@ -1,0 +1,25 @@
+version: 1
+project:
+  name: ""
+  profile_path: "PROJECT_PROFILE.md"
+task:
+  id: ""
+  title: ""
+  objective: ""
+  in_scope: []
+  out_of_scope: []
+sources:
+  required_files: []
+  optional_files: []
+  adrs: []
+  contracts: []
+constraints:
+  preserve_external_behavior: true
+  allow_new_dependencies: false
+  allow_schema_changes: false
+  allow_breaking_changes: false
+verification:
+  commands: []
+  required_checks: []
+assumptions: []
+unknowns: []

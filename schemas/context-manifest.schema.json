@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enterprise Engineering OS Context Manifest",
+  "type": "object",
+  "required": [
+    "version",
+    "project",
+    "task",
+    "sources",
+    "constraints",
+    "verification"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "project": {
+      "type": "object",
+      "required": [
+        "name",
+        "profile_path"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "profile_path": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "task": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "objective",
+        "in_scope",
+        "out_of_scope"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "objective": {
+          "type": "string"
+        },
+        "in_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "out_of_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "object",
+      "required": ["required_files", "optional_files", "adrs", "contracts"],
+      "properties": {
+        "required_files": { "$ref": "#/$defs/stringArray" },
+        "optional_files": { "$ref": "#/$defs/stringArray" },
+        "adrs": { "$ref": "#/$defs/stringArray" },
+        "contracts": { "$ref": "#/$defs/stringArray" }
+      },
+      "additionalProperties": false
+    },
+    "constraints": {
+      "type": "object",
+      "required": [
+        "preserve_external_behavior",
+        "allow_new_dependencies",
+        "allow_schema_changes",
+        "allow_breaking_changes"
+      ],
+      "properties": {
+        "preserve_external_behavior": { "type": "boolean" },
+        "allow_new_dependencies": { "type": "boolean" },
+        "allow_schema_changes": { "type": "boolean" },
+        "allow_breaking_changes": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "verification": {
+      "type": "object",
+      "required": ["commands", "required_checks"],
+      "properties": {
+        "commands": { "$ref": "#/$defs/stringArray" },
+        "required_checks": { "$ref": "#/$defs/stringArray" }
+      },
+      "additionalProperties": false
+    },
+    "assumptions": {
+      "$ref": "#/$defs/stringArray"
+    },
+    "unknowns": {
+      "$ref": "#/$defs/stringArray"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "stringArray": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    }
+  }
+}
