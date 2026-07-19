@@ -8,9 +8,9 @@
 
 ### Scenario
 
-Given  
-When  
-Then  
+- Given:
+- When:
+- Then:
 
 ## Domain boundary
 
